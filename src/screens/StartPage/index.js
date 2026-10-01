@@ -15,7 +15,7 @@ export const StartScreen = () => {
     return(
         <View style={styles.containerStartScreen}>
             <Image source={logo}/>
-            <Text style={styles.textWelcome}>Seu app para comprar energéticos de forma rápida, prática e segura. Encontre suas marcas favoritas e receba onde estiver.</Text>
+            <Text style={styles.textWelcome}>Seu app para comprar energéticos de forma rápida,prática e segura. Encontre suas marcas favoritas e receba onde estiver.</Text>
             <ButtonPrimary title="Entrar"/>
             <ButtonOutline title="Cadastrar"/>
         </View>

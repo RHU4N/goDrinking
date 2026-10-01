@@ -6,6 +6,7 @@ import {fonts} from "../../themes/fonts"
 export const styles = StyleSheet.create({
     containerStartScreen:{
         backgroundColor: colors.colorDarkPurple,
+        height:"100vh"
 
                
     }, 
