@@ -3,8 +3,8 @@ import { styles } from "./style"
 
 export const ButtonPrimary = ({title}) => {
     return (
-        <Pressable style={styles.button}>
-            <Text style={styles.text}>{title}</Text>
+        <Pressable style={styles.btnPrimary}>
+            <Text style={styles.txtBtnPrimary}>{title}</Text>
         </Pressable>
     )
 }
