@@ -1,11 +1,11 @@
 import { StatusBar } from 'expo-status-bar';
 import { StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { StartScreen } from './screens/StartPage';
+import { StartScreen } from './screens/StartScreen';
 
 export default function App() {
   return (
-    <SafeAreaView>
+    <SafeAreaView style={{flex:1}}>
       <StartScreen />
     </SafeAreaView>
   );
