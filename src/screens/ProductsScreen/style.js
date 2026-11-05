@@ -12,17 +12,12 @@ export const styles = StyleSheet.create({
     width: 140,
     height: 55,
   },
-    containerProducts: {
-    flexDirection: "row",
-    flexWrap:"wrap",
-    gap: 10,
-  },
   searchInput: {
-    backgroundColor: "rgba(222, 30, 236, 0.21)",
-    width: 338,
+    width: 310,
     height: 40,
+    backgroundColor: "rgba(222, 30, 236, 0.21)",
     borderRadius: 5,
-    borderWidth: 2,
+    borderWidth: 1,
     borderColor: "#DE1EEC",
     color: colors.colorWhite,
   },
@@ -32,14 +27,24 @@ export const styles = StyleSheet.create({
     alignSelf: "center",
     gap: 10,
   },
-  textProducts: {
+  ourProducts: {
+    gap: 20,
+  },
+  textOurProducts: {
     color: colors.colorWhite,
-    fontSize: 24,
-    fontweight: "700",
+    fontSize: 40,
+    fontWeight: "700",
     fontFamily: fonts.fontTitle,
   },
-    textProductsBold: {
+  textHighlightOurProducts: {
     color: colors.colorHotDrink,
+    fontFamily: fonts.fontTitle,
+    fontWeight: "700",
+    fontSize: 40,
   },
-
+  containerProducts: {
+    flexDirection: "row",
+    flexWrap: "wrap",
+    gap:10,
+  },
 });
