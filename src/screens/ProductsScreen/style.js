@@ -24,10 +24,12 @@ export const styles = StyleSheet.create({
     borderRadius: 5,
     borderWidth: 2,
     borderColor: "#DE1EEC",
+    color: colors.colorWhite,
   },
   containerSearch: {
     flexDirection: "row",
     alignItems: "center",
+    alignSelf: "center",
     gap: 10,
   },
   textProducts: {
