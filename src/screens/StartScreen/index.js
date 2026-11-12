@@ -1,4 +1,4 @@
-import {View, Text, Image} from 'react-native'
+import {View, Text, Image, Pressable} from 'react-native'
 import { ButtonPrimary } from '../../components/ButtonPrimary'
 import { ButtonOutline } from '../../components/ButtonOutline'
 import logo from "../../assets/images/logo.png"
@@ -16,6 +16,9 @@ export const StartScreen = () => {
         <View style={styles.containerStartScreen}>
             <Image source={logo}/>
             <Text style={styles.textWelcome}>Seu app para comprar energéticos de forma rápida,prática e segura. Encontre suas marcas favoritas e receba onde estiver.</Text>
+            <Pressable>
+                
+            </Pressable>
             <ButtonPrimary title="Entrar"/>
             <ButtonOutline title="Cadastrar"/>
         </View>
