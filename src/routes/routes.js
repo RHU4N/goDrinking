@@ -5,7 +5,7 @@ import { HomeScreen } from "../screens/HomeScreen";
 import { ProductsScreen } from "../screens/ProductsScreen";
 import { DetailsScreen } from "../screens/DetailsScreen";
 
-export const appRoutes = () => {
+export default function AppRoutes() {
     const Stack = createNativeStackNavigator();
     return (
         <NavigationContainer>
@@ -13,19 +13,22 @@ export const appRoutes = () => {
                 <Stack.Screen
                     name="start"
                     component={StartScreen}
-                    options={{ title: "Start" }}
+                    options={{headerShown: false }}
                 />
                 <Stack.Screen
                     name="home"
                     component={HomeScreen}
+                    options={{headerShown: false }}
                 />
                 <Stack.Screen
                     name="products"
                     component={ProductsScreen}
+                    options={{headerShown: false }}
                 />
                 <Stack.Screen
                     name="details"
                     component={DetailsScreen}
+                    options={{headerShown: false }}
                 /> 
               </Stack.Navigator>
         </NavigationContainer>
