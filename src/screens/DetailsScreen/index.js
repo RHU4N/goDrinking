@@ -1,16 +1,22 @@
-import { View, Image, Text } from "react-native";
+import { View, Image, Text,Pressable } from "react-native";
 import ProductImage from "../../assets/images/size1.png";
 import CardDetails from "../../assets/images/cardProductDetail.png";
 import { useFonts } from "expo-font";
 import { styles } from "./style";
 import { ButtonPrimary } from "../../components/ButtonPrimary";
+import returnImage from "../../assets/images/return.png";
+import { useNavigation } from "@react-navigation/native";
 
 export const DetailsScreen = () => {
+  const navigation = useNavigation();
   useFonts({
     Oswald: require("../../assets/fonts/Oswald-VariableFont_wght.ttf"),
   });
   return (
     <View style ={styles.containerDetails}>
+      <Pressable onPress={() => navigation.goBack()}>
+        <Image source={returnImage} style={styles.returnImage} />
+      </Pressable>
       <View style={styles.featuredProducts}>
         <Image source={ProductImage} />
         <View style={styles.imagesProducts}>

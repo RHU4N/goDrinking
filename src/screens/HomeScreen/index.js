@@ -1,5 +1,5 @@
-import { View, Text, Image, ScrollView } from "react-native";
-import logo from "../../assets/images/logo.png";
+import { View, Text, ScrollView } from "react-native";
+import { Logo } from "../../components/Logo";
 import { OurOffers } from "../../components/OurOffers";
 import { AvailableSizes } from "../../components/AvaliableSizes";
 import { styles } from "./style";
@@ -13,7 +13,7 @@ export const HomeScreen = () => {
 
   return (
     <ScrollView contentContainerStyle={styles.containerHomeScreen}>
-      <Image source={logo} style={styles.logoHome} />
+      <Logo />
       <OurOffers />
       <AvailableSizes />
       <OurHighlights />

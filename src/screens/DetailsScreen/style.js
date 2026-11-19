@@ -58,5 +58,12 @@ export const styles = StyleSheet.create({
     color: colors.colorGray,
     width: 380,
     fontSize: 18,
-  }
+  },
+  returnImage: {
+    width: 30,
+    height: 30,
+    selfAlign: "flex-start",
+    marginTop: 20,
+    marginLeft: 20,
+  },
 });
