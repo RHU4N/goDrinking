@@ -1,9 +1,9 @@
 import { Pressable,Text } from "react-native"
 import { styles } from "./style"
 
-export const ButtonPrimary = ({title}) => {
+export const ButtonPrimary = ({title, onPress}) => {
     return (
-        <Pressable style={styles.btnPrimary}>
+        <Pressable onPress={onPress} style={styles.btnPrimary}>
             <Text style={styles.txtBtnPrimary}>{title}</Text>
         </Pressable>
     )

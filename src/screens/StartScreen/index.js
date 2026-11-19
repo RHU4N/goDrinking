@@ -18,10 +18,7 @@ export const StartScreen = () => {
         <View style={styles.containerStartScreen}>
             <Image source={logo}/>
             <Text style={styles.textWelcome}>Seu app para comprar energéticos de forma rápida,prática e segura. Encontre suas marcas favoritas e receba onde estiver.</Text>
-            <Pressable onPress={() => navigation.navigate('home')} style={{backgroundColor: '#ff8c00', padding: 10, borderRadius: 5, marginBottom: 10}}>
-                <Text style={{color: '#fff'}}>clica e vai</Text>
-            </Pressable>
-            <ButtonPrimary title="Entrar"/>
+            <ButtonPrimary onPress={() => navigation.navigate('home')} title="Entrar"/>
             <ButtonOutline title="Cadastrar"/>
         </View>
     )

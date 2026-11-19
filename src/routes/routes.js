@@ -9,26 +9,22 @@ export default function AppRoutes() {
     const Stack = createNativeStackNavigator();
     return (
         <NavigationContainer>
-            <Stack.Navigator>
+            <Stack.Navigator initialRouteName="start" screenOptions={{headerShown: false}}>
                 <Stack.Screen
                     name="start"
                     component={StartScreen}
-                    options={{headerShown: false }}
                 />
                 <Stack.Screen
                     name="home"
                     component={HomeScreen}
-                    options={{headerShown: false }}
                 />
                 <Stack.Screen
                     name="products"
                     component={ProductsScreen}
-                    options={{headerShown: false }}
                 />
                 <Stack.Screen
                     name="details"
                     component={DetailsScreen}
-                    options={{headerShown: false }}
                 /> 
               </Stack.Navigator>
         </NavigationContainer>
